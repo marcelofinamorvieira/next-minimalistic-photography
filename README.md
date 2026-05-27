@@ -51,15 +51,15 @@ Once the setup of the project and repo is done, clone the repo locally.
 
 In your DatoCMS' project, go to the **Settings** menu at the top and click **API tokens**.
 
-Then click **Read-only API token** and copy the token.
+Then click **CDA Only (Published)** and copy the token.
 
-Next, copy the `.env.example` file in this directory to `.env` (which will be ignored by Git):
+Next, copy the `.env.local.sample` file in this directory to `.env.local` (which will be ignored by Git):
 
 ```bash
 cp .env.local.sample .env.local
 ```
 
-and set the `NEXT_DATOCMS_API_TOKEN` variable as the API token you just copied.
+and set the `DATOCMS_PUBLISHED_CONTENT_CDA_TOKEN` variable as the `CDA Only (Published)` token.
 
 #### Run your project locally
 
